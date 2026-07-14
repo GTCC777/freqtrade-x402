@@ -1,0 +1,29 @@
+{
+  "listen": { "host": "127.0.0.1", "port": 8080, "ws_token": "CHANGE-ME" },
+  "private_key_env": "X402_PRIVATE_KEY",
+  "max_price_usdc": "0.05",
+  "feeds": [
+    {
+      "pair": "ETH/USDT:USDT",
+      "timeframe": "1h",
+      "candle_type": "futures",
+      "url": "https://cryptopulse.theaslangroupllc.com/api/funding-check?coin=ETH",
+      "columns": {
+        "funding_annualized_pct": "markets.0.funding_annualized_pct",
+        "oi_usd": "markets.0.open_interest_usd"
+      },
+      "poll_seconds": 60
+    },
+    {
+      "pair": "BTC/USDT:USDT",
+      "timeframe": "1h",
+      "candle_type": "futures",
+      "url": "https://cryptopulse.theaslangroupllc.com/api/volatility-check?coin=BTC&interval=1h",
+      "columns": {
+        "realized_vol_pct": "metrics.realized_vol_annualized_pct",
+        "natr_pct": "metrics.natr_pct"
+      },
+      "poll_seconds": 300
+    }
+  ]
+}
