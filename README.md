@@ -106,6 +106,11 @@ one paid call can populate many columns. Cost = `86400 / poll_seconds × price �
 | `cryptopulse…/api/funding-check?coin=ETH` | $0.02 | annualized funding, open interest |
 | `cryptopulse…/api/funding-arb-scan` | $0.05 | best cross-venue funding spread |
 | `cryptopulse…/api/volatility-check?coin=BTC` | $0.02 | realized vol, NATR, Bollinger width |
+| `cryptopulse…/api/equity-marks?symbol=TSLA` | $0.03 | stock/commodity/FX mark **24/7 incl. weekends**, 24h change |
+| `cryptopulse…/api/mark-quality?symbol=SKHX` | $0.03 | HIP-3 price trust score, oracle divergence (bps) |
+| `cryptopulse…/api/lending-rates?token=USDC` | $0.03 | native borrow/supply APR, utilization |
+| `cryptopulse…/api/event-odds?q=fed` | $0.03 | real-money FOMC / event implied odds |
+| `cryptopulse…/api/whale-positions?address=0x…` | $0.03 | any wallet's net long/short skew |
 | `macropulse…/api/macro/bls-series?series=cpi` | $0.02 | US CPI with computed YoY |
 
 Full catalog (~900 endpoints, each with `/pricing.md` + `/llms.txt`):

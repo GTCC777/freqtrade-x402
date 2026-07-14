@@ -24,6 +24,30 @@
         "natr_pct": "metrics.natr_pct"
       },
       "poll_seconds": 300
+    },
+    {
+      "_comment": "Weekend/overnight equity regime — TSLA keeps trading on Hyperliquid when Wall St is closed. Use tsla_change_24h as a cross-asset risk-sentiment column on your crypto pairs.",
+      "pair": "BTC/USDT:USDT",
+      "timeframe": "1h",
+      "candle_type": "futures",
+      "url": "https://cryptopulse.theaslangroupllc.com/api/equity-marks?symbol=TSLA",
+      "columns": {
+        "tsla_mark": "markets.0.mark_price",
+        "tsla_change_24h": "markets.0.change_24h_pct"
+      },
+      "poll_seconds": 600
+    },
+    {
+      "_comment": "Native HyperCore lending — supply APR + utilization for a stablecoin-yield regime filter.",
+      "pair": "HYPE/USDT:USDT",
+      "timeframe": "1h",
+      "candle_type": "futures",
+      "url": "https://cryptopulse.theaslangroupllc.com/api/lending-rates?token=USDC",
+      "columns": {
+        "usdc_supply_apr": "reserves.0.supply_apr_pct",
+        "usdc_utilization": "reserves.0.utilization_pct"
+      },
+      "poll_seconds": 900
     }
   ]
 }
